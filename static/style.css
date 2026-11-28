@@ -1,0 +1,143 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f4;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body.ejercicio1 {
+    background-color: #ede7f6;
+}
+
+body.ejercicio2 {
+    background-color: #e8f5e9;
+}
+
+.contenedor {
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    min-width: 340px;
+}
+
+h1 {
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+/* Botones del menú */
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.boton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 170px;
+    height: 170px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    transition: transform 0.15s;
+}
+
+.boton:hover {
+    transform: scale(1.06);
+}
+
+.boton1 {
+    background-color: #bc13fe;
+    color: #ffffff;
+}
+
+.boton2 {
+    background-color: #39ff14;
+    color: #000000;
+}
+
+/* Formularios */
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 12px 0 4px;
+    color: #444444;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbbbbb;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.enviar {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+body.ejercicio1 .enviar {
+    background-color: #b39ddb;
+    color: #2d1b4e;
+}
+
+body.ejercicio1 .enviar:hover {
+    background-color: #9575cd;
+}
+
+body.ejercicio2 .enviar {
+    background-color: #a5d6a7;
+    color: #1b3d1f;
+}
+
+body.ejercicio2 .enviar:hover {
+    background-color: #81c784;
+}
+
+/* Mensajes */
+.mensaje {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.resultado {
+    background-color: #f3effa;
+}
+
+.error {
+    background-color: #fdecea;
+    color: #b71c1c;
+}
+
+.exito {
+    background-color: #e8f5e9;
+    color: #1b5e20;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 20px;
+    color: #555555;
+    text-decoration: none;
+}
